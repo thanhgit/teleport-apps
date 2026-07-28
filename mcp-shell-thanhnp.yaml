@@ -1,0 +1,10 @@
+kind: app
+version: v3
+metadata:
+  name: mcp-shell-thanhnp
+  labels:
+    owner: "thanhnp"
+    department: "devops"
+spec:
+  uri: "http://127.0.0.1:8000"
+  public_addr: "mcp-shell-public.thanhnp.util4dev.tech"

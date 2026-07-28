@@ -1,0 +1,11 @@
+kind: app
+version: v3
+metadata:
+  name: uptime-util4devops
+  labels:
+    owner: "util4devops"
+    department: "devops"
+    scope: "person"
+spec:
+  uri: "http://127.0.0.1:3001"
+  public_addr: "uptime-public.thanhnp.util4dev.tech"

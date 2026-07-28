@@ -13,3 +13,6 @@ rm-app-rs:
 		echo "Delete apps: $$i"; \
 		tctl rm apps/$$i; \
 	done
+
+bot-add-mcp-role:
+	tctl bots update example --add-roles mcp-sever-role

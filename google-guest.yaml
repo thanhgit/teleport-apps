@@ -1,0 +1,10 @@
+kind: app
+version: v3
+metadata:
+  name: google-guest
+  labels:
+    owner: "guest"
+    department: "customer_support"
+spec:
+  uri: "https://google.com"
+  public_addr: "google-public.guest.util4dev.tech"
