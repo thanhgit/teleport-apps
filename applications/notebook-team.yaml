@@ -7,4 +7,4 @@ metadata:
     department: "devops"
 spec:
   uri: "http://localhost:9999"
-  public_addr: "notebook-public.thanhnp.util4dev.tech"
+  public_addr: "notebook-public.team.util4dev.tech"
